@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Екатерина Ахметханова — Учитель математики</title>
+  <meta name="description" content="Сайт‑визитка молодого педагога: подходы, достижения, мероприятия, контакты." />
+  <meta name="color-scheme" content="light only">
+  <meta property="og:title" content="Екатерина Ахметханова — Учитель математики" />
+  <meta property="og:description" content="Современный, тёплый и яркий сайт‑визитка. Подходы, достижения, мероприятия, видео." />
+  <meta property="og:type" content="website" />
+  <meta property='og:image' content='assets/портеретное-фото-педагога.jpg' />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <div class="nav">
+    <div class="container nav-wrap">
+      <div class="brand" aria-label="Екатерина Ахметханова — Учитель математики">
+        <span class="dot" aria-hidden="true"></span>
+        <span>Екатерина Ахметханова</span>
+      </div>
+      <nav class="menu" aria-label="Основная навигация">
+        <a href="#about">Обо мне</a>
+        <a href="#methods">Подходы</a>
+        <a href="#achievements">Достижения</a>
+        <a href="#events">Мероприятия</a>
+        <a href="#video">Видео</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <button class="hamb btn btn-outline" aria-label="Меню" onclick="openSheet()">Меню</button>
+    </div>
+  </div>
+
+  <div id="sheet" class="sheet" onclick="closeSheet(event)">
+    <div class="sheet-panel" role="dialog" aria-modal="true" aria-label="Мобильное меню">
+      <a href="#about" onclick="closeSheet()">Обо мне</a>
+      <a href="#methods" onclick="closeSheet()">Подходы</a>
+      <a href="#achievements" onclick="closeSheet()">Достижения</a>
+      <a href="#events" onclick="closeSheet()">Мероприятия</a>
+      <a href="#video" onclick="closeSheet()">Видео</a>
+      <a href="#contacts" onclick="closeSheet()">Контакты</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero container" id="top">
+    <div class="grid grid-2">
+      <div>
+        <span class="badge">Учитель математики • г. Ханты‑Мансийск</span>
+        <h1 class="title">Современный и тёплый подход к математике</h1>
+        <p class="subtitle">«Результат нашей работы длиннее, чем наша жизнь»</p>
+        <div class="cta">
+          <a class="btn" href="#contacts" aria-label="Написать в мессенджер">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 11l18-8-8 18-2-7-8-3z" fill="currentColor"/></svg>
+            Написать
+          </a>
+          <a class="btn btn-outline" href="#achievements">Достижения</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <div class="card">
+          <img src='assets/портеретное-фото-педагога.jpg' alt='Портрет — Екатерина Ахметханова' loading='lazy' />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT (redesigned) -->
+  <section id="about" class="container">
+    <div class="sec-head">
+      <h2 class="sec-title">Обо мне</h2>
+      <span class="sec-note">МБОУ «СОШ №5 им. И.З. Безноскова»</span>
+    </div>
+    <div class="card soft">
+      <div class="grid grid-2">
+        <div class="about-left">
+          <p class="bio"><strong>Ахметханова Екатерина Александровна.</strong> Студентка ОмГПУ (профиль — математическое образование). В прошлом — курсант Сасовского лётного училища гражданской авиации. В педагогике опираюсь на принцип успешности: каждый ученик может быть консультантом или экспертом.</p>
+          <div class="pills">
+            <span class="pill">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+              Дифференциация
+            </span>
+            <span class="pill">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 12l4 4L19 6l2 2-12 12-6-6z"/></svg>
+              Критерии оценивания
+            </span>
+            <span class="pill">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 6h16v2H4zm0 5h10v2H4zm0 5h16v2H4z"/></svg>
+              Перевёрнутый класс
+            </span>
+            <span class="pill">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 4h18v2H3zm0 6h18v2H3zm0 6h12v2H3z"/></svg>
+              Кейс‑метод
+            </span>
+          </div>
+        </div>
+        <div>
+          <div class="facts">
+            <div class="fact"><div class="big">10+ лекций</div><div class="muted">и публичных выступлений</div></div>
+            <div class="fact"><div class="big">3 года</div><div class="muted">педагогического стажа</div></div>
+            <div class="fact"><div class="big">Учитель</div><div class="muted">I квалификационной категории</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHODS with new SVG icons -->
+  <section id="methods" class="container">
+    <div class="sec-head">
+      <h2 class="sec-title">Педагогические подходы</h2>
+    </div>
+    <div class="grid grid-3">
+      <div class="card method"><div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 18H3L12 3z"/></svg></div><div><strong>Дифференциация</strong><br><span class="muted">Задачи в 3 уровня, гибкие группы, выбор темпа.</span></div></div>
+      <div class="card method"><div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l12-12-1.4-1.4z"/></svg></div><div><strong>Критериальное оценивание</strong><br><span>Рубрики, чек‑листы, само‑ и взаимооценка.</span></div></div>
+      <div class="card method"><div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 6h16v2H4zm0 5h10v2H4zm0 5h16v2H4z"/></svg></div><div><strong>Перевёрнутый класс</strong><br><span>максимум практики на уроке</span></div></div>
+      <div class="card method"><div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5h18v4H3zM3 11h12v8H3z"/></svg></div><div><strong>Кейс‑метод</strong><br><span>Контекстные задачи из реальной жизни.</span></div></div>
+      <div class="card method"><div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg></div><div><strong>Игровые разминки</strong><br><span>Внимательность, счёт и логика.</span></div></div>
+      <div class="card method"><div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.8 0 5-2.2 5-5s-2.2-5-5-5-5 2.2-5 5 2.2 5 5 5zm0 2c-3.3 0-10 1.7-10 5v3h20v-3c0-3.3-6.7-5-10-5z"/></svg></div><div><strong>Роль консультанта</strong><br><span>Каждый может стать экспертом для одноклассников.</span></div></div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS rail -->
+  <section id="achievements" class="container">
+    <div class="sec-head">
+      <h2 class="sec-title">Попа какашечки бум бум и пуууукииии</h2>
+      <span class="sec-note">лекции, выступления, форумы, проекты</span>
+    </div>
+    <div class="rail">
+      <button class="navbtn prev" aria-label="Назад" onclick="railMove('ach',-1)">‹</button>
+      <div id="ach" class="track">
+        <article class='card ach-card card-snap'><img class='ach-img' loading='lazy' src='assets/фото-с-научнои-конференции.jpg' alt='Фото с научной конференции'><div class='ach-caption'>Научно-практическая конференция «Математика и информатика – предметы формирования основ логического мышления» </div><div class='ach-meta'></div></article>
+        <article class='card ach-card card-snap'><img class='ach-img' loading='lazy' src='assets/DSC_8620.jpg' alt='Выступление в проекте «Знание»'><div class='ach-caption'>Проект «Знание.Лектор»</div><div class='ach-meta'></div></article>
+        <article class='card ach-card card-snap'><img class='ach-img' loading='lazy' src='assets/форум-машук.jpg' alt='Форум «Машук»'><div class='ach-caption'>Всероссийский форум «Машук»</div><div class='ach-meta'></div></article>
+        <article class='card ach-card card-snap'><img class='ach-img' loading='lazy' src='assets/форум-машук2.jpg' alt='Форум «Машук»'><div class='ach-caption'>Всероссийский форум «Машук» — финал</div><div class='ach-meta'></div></article>
+        <article class='card ach-card card-snap'><img class='ach-img' loading='lazy' src='assets/представление-своего-проекта-на-всероссии-ском-форме-крапива.jpg' alt='Проект «Крапива» — защита'><div class='ach-caption'>Всероссийский форум «Крапива» — защита проекта</div><div class='ach-meta'></div></article>
+        <article class='card ach-card card-snap'><img class='ach-img' loading='lazy' src='assets/окончание-всероссии-ского-форму-крапива.jpg' alt='Проект «Крапива» — финал'><div class='ach-caption'>Всероссийский форум «Крапива» — финал</div><div class='ach-meta'></div></article>
+        <article class='card ach-card card-snap'><img class='ach-img' loading='lazy' src='assets/мероприятие-ко-дню-учителя-в-омгпу.jpg' alt='День учителя — ОМГПУ'><div class='ach-caption'>День учителя в ОмГПУ</div><div class='ach-meta'></div></article>
+        <article class='card ach-card card-snap'><img class='ach-img' loading='lazy' src='assets/соревнование-по-волеи-болу-среди-педагогических-коллективов.jpg' alt='Волейбол: педколлективы'><div class='ach-caption'>Спартакиада. Волейбол</div><div class='ach-meta'></div></article>
+        <article class='card ach-card card-snap'><img class='ach-img' loading='lazy' src='assets/педагогическии-тур-сле-т.jpg' alt='Педагогический турслёт'><div class='ach-caption'>Педагогический турслёт</div><div class='ach-meta'></div></article>
+      </div>
+      <button class="navbtn next" aria-label="Вперёд" onclick="railMove('ach',1)">›</button>
+    </div>
+  </section>
+
+  <!-- EVENTS rail (bigger cards) -->
+  <section id="events" class="container">
+    <div class="sec-head">
+      <h2 class="sec-title">Мероприятия с классом</h2>
+      <span class="sec-note">лучшие моменты</span>
+    </div>
+    <div class="rail">
+      <button class="navbtn prev" aria-label="Назад" onclick="railMove('evt',-1)">‹</button>
+      <div id="evt" class="track">
+        <article class='event-card card-snap'><img loading='lazy' src='assets/посещение-географического-общества-с-классом.jpg' alt='Русское географическое общество'><div class='event-overlay'><div class='event-title'>Русское географическое общество</div><div class='event-meta'> </div></div></article>
+        <article class='event-card card-snap'><img loading='lazy' src='assets/почещение-с-классом-биатлона-в-ханты-мансии-ске.jpg' alt='Биатлон. Зрительские потоки'><div class='event-overlay'><div class='event-title'>Биатлон. Зрительские потоки</div><div class='event-meta'></div></div></article>
+        <article class='event-card card-snap'><img loading='lazy' src='assets/пришкольныи-лагерь-2.jpg' alt='Пришкольный летний лагерь'><div class='event-overlay'><div class='event-title'>Пришкольный летний лагерь</div><div class='event-meta'></div></div></article>
+        <article class='event-card card-snap'><img loading='lazy' src='assets/пришкольныи-лагерь-была-вожатои.jpg' alt='Воспитатель в пришкольном летнем лагере'><div class='event-overlay'><div class='event-title'>Воспитатель в пришкольном летнем лагере</div><div class='event-meta'></div></div></article>
+        <article class='event-card card-snap'><img loading='lazy' src='assets/новгоднии-квиз-с-классом.jpg' alt='Новогодний квиз'><div class='event-overlay'><div class='event-title'>Новогодний квиз</div><div class='event-meta'></div></div></article>
+        <article class='event-card card-snap'><img loading='lazy' src='assets/новогоднее-представление-с-классом.jpg' alt='Новогоднее представление'><div class='event-overlay'><div class='event-title'>Новогоднее представление</div><div class='event-meta'></div></div></article>
+        <article class='event-card card-snap'><img loading='lazy' src='assets/фото-с-классом.jpg' alt='Линейка ко дню знаний'><div class='event-overlay'><div class='event-title'>Линейка ко Дню знаний</div><div class='event-meta'></div></div></article>
+        <article class='event-card card-snap'><img loading='lazy' src='assets/фото-с-классом2.jpg' alt='Культура для школьников'><div class='event-overlay'><div class='event-title'>Культура для школьников</div><div class='event-meta'></div></div></article>
+        <article class='event-card card-snap'><img loading='lazy' src='assets/фото-с-классом-4.jpg' alt='Профессиональные пробы в ЮГУ'><div class='event-overlay'><div class='event-title'>Профессиональные пробы в ЮГУ</div><div class='event-meta'></div></div></article>
+        <article class='event-card card-snap'><img loading='lazy' src='assets/фото-с-классом-3.jpg' alt='Фото с классом'><div class='event-overlay'><div class='event-title'>Мероприятие ко Дню учителя</div><div class='event-meta'></div></div></article>
+      </div>
+      <button class="navbtn next" aria-label="Вперёд" onclick="railMove('evt',1)">›</button>
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section class='container' id='video'><div class='sec-head'><h2 class='sec-title'>Видео</h2><span class='sec-note'>видеоэссе / фрагмент</span></div><div class='card'><video autoplay loop muted playsinline preload='auto'><source src='assets/форум-машук-прикольное.mp4' type='video/mp4'>Ваш браузер не поддерживает видео.</video><p class='sec-note'>Видео автоматически воспроизводится без элементов управления.</p></div></section>
+
+  <!-- CONTACTS -->
+  <section id="contacts" class="container">
+    <div class="sec-head">
+      <h2 class="sec-title">Контакты</h2>
+      <span class="sec-note">быстрая связь</span>
+    </div>
+    <div class="grid grid-2">
+      <div class="card">
+        <p><strong>Написать Екатерине:</strong></p>
+        <p>
+          <a class="btn" href="https://vk.com/id225379163" target="_blank" rel="noopener">VK</a>
+          <a class="btn btn-outline" href="https://t.me/Aekaterinaaleks" target="_blank" rel="noopener">Telegram</a>
+        </p>
+        <p class='muted'>Отсканируйте QR, чтобы перейти в Telegram.</p><img class='qr' src='assets/qr-код-на-телеграмм.jpg' alt='QR — Telegram' />
+      </div>
+      <div class="card form">
+        <form onsubmit="event.preventDefault(); alert('Спасибо! Сообщение отправлено (демо).');">
+          <label>Ваше имя<br><input required name="name" placeholder="Иван Иванов"></label><br><br>
+          <label>Сообщение<br><textarea required name="msg" rows="4" placeholder="Ваш вопрос..."></textarea></label><br><br>
+          <button class="btn" type="submit">Отправить</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="container">
+    © <span id="y"></span> Екатерина Ахметханова • Учитель математики • МБОУ «СОШ №5 им. И.З. Безноскова», Ханты‑Мансийск
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
